@@ -1,0 +1,67 @@
+[
+  {
+    "slug": "mercimek-corbasi",
+    "ad": "Mercimek Çorbası",
+    "kategori": "turk",
+    "porsiyon_etiketi": "1 kase",
+    "porsiyon_g": null,
+    "kcal": null,
+    "protein_g": null,
+    "karbonhidrat_g": null,
+    "yag_g": null,
+    "kaynak": "",
+    "guncelleme_tarihi": ""
+  },
+  {
+    "slug": "lahmacun",
+    "ad": "Lahmacun",
+    "kategori": "turk",
+    "porsiyon_etiketi": "1 adet",
+    "porsiyon_g": null,
+    "kcal": null,
+    "protein_g": null,
+    "karbonhidrat_g": null,
+    "yag_g": null,
+    "kaynak": "",
+    "guncelleme_tarihi": ""
+  },
+  {
+    "slug": "manti",
+    "ad": "Mantı",
+    "kategori": "turk",
+    "porsiyon_etiketi": "1 porsiyon",
+    "porsiyon_g": null,
+    "kcal": null,
+    "protein_g": null,
+    "karbonhidrat_g": null,
+    "yag_g": null,
+    "kaynak": "",
+    "guncelleme_tarihi": ""
+  },
+  {
+    "slug": "menemen",
+    "ad": "Menemen",
+    "kategori": "turk",
+    "porsiyon_etiketi": "1 porsiyon",
+    "porsiyon_g": null,
+    "kcal": null,
+    "protein_g": null,
+    "karbonhidrat_g": null,
+    "yag_g": null,
+    "kaynak": "",
+    "guncelleme_tarihi": ""
+  },
+  {
+    "slug": "dallas-steak",
+    "ad": "Dallas Steak",
+    "kategori": "dunya",
+    "porsiyon_etiketi": "300 g",
+    "porsiyon_g": null,
+    "kcal": null,
+    "protein_g": null,
+    "karbonhidrat_g": null,
+    "yag_g": null,
+    "kaynak": "",
+    "guncelleme_tarihi": ""
+  }
+]

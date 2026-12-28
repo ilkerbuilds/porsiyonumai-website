@@ -1,0 +1,98 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #f8f3eb;
+  --color-card: #fbf2e5;
+  --color-sand: #efe6d6;
+  --color-line: #e4d9c6;
+  --color-charcoal: #332d29;
+  --color-muted: #6b625b;
+  --color-terracotta: #ca6c43;
+  --color-terracotta-dark: #ab5e3b;
+  --color-olive: #878861;
+  --color-mustard: #daa14f;
+  --color-slate-blue: #728085;
+  --color-error: #a8392b;
+
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+:root {
+  color-scheme: light;
+  background-color: #f8f3eb;
+  color: #332d29;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #f8f3eb;
+}
+
+body {
+  background-color: #f8f3eb;
+  color: #332d29;
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+
+h1,
+h2,
+h3,
+.font-display {
+  font-family: "Fraunces", Georgia, serif;
+  font-weight: 600;
+  font-optical-sizing: auto;
+}
+
+h1,
+h2 {
+  text-wrap: balance;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Yatay kaydırılabilir yemek kartları için ince gizli scrollbar */
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Erişilebilir odak halkası */
+:focus-visible {
+  outline: 2px solid #ca6c43;
+  outline-offset: 2px;
+}
+
+/* Honeypot alanı - botları yakalamak için görsel olarak tamamen gizli */
+.hp-field {
+  position: absolute;
+  left: -9999px;
+  top: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  opacity: 0;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

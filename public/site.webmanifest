@@ -1,0 +1,22 @@
+{
+  "name": "Porsiyonum AI",
+  "short_name": "Porsiyonum AI",
+  "description": "Fotoğrafını çek, kalorisini öğren. Türk ve dünya mutfağı için kalori ve makro takibi.",
+  "lang": "tr",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8f3eb",
+  "theme_color": "#f8f3eb",
+  "icons": [
+    {
+      "src": "/assets/aistudio/favicon-192_6bc8663a.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/aistudio/favicon-512_2d54d921.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

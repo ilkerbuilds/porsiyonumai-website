@@ -1,0 +1,6 @@
+{
+  "name": "Porsiyonum AI",
+  "description": "Yemeğinin fotoğrafını çek, kalori, protein, karbonhidrat ve yağını saniyeler içinde öğren. Mercimek çorbasından dallas steak'e, Türk ve dünya mutfağını tanır.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
