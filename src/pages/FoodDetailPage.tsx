@@ -82,7 +82,7 @@ export function FoodDetailPage({ slug }: { slug: string }) {
 
       {/* AI arama araçları için ilk paragraf net cevap */}
       <p className="mt-4 text-[18px] text-charcoal leading-relaxed">
-        1 {food.porsiyon_etiketi} ({formatNumberTr(food.porsiyon_g)} g) {lower} yaklaşık{' '}
+        {food.porsiyon_etiketi} ({formatNumberTr(food.porsiyon_g)} g) {lower} yaklaşık{' '}
         <strong className="font-semibold tabular-nums">{formatNumberTr(food.kcal)}</strong>{' '}
         kaloridir.
       </p>

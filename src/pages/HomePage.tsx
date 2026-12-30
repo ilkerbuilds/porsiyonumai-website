@@ -494,7 +494,7 @@ export function HomePage() {
                         <div className="rounded-xl bg-card border border-line px-2.5 py-2">
                           <p className="text-[10px] text-muted">Kalori</p>
                           <p className="text-[16px] font-semibold text-charcoal leading-tight mt-0.5">
-                            270 kcal
+                            306 kcal
                           </p>
                         </div>
                         <div className="rounded-xl bg-card border border-line px-2.5 py-2">
@@ -502,7 +502,7 @@ export function HomePage() {
                             Protein
                           </p>
                           <p className="text-[16px] font-semibold text-charcoal leading-tight mt-0.5">
-                            11 g
+                            13 g
                           </p>
                         </div>
                         <div className="rounded-xl bg-card border border-line px-2.5 py-2">
@@ -510,7 +510,7 @@ export function HomePage() {
                             Karbonhidrat
                           </p>
                           <p className="text-[16px] font-semibold text-charcoal leading-tight mt-0.5">
-                            33 g
+                            39 g
                           </p>
                         </div>
                         <div className="rounded-xl bg-card border border-line px-2.5 py-2">
@@ -518,7 +518,7 @@ export function HomePage() {
                             Yağ
                           </p>
                           <p className="text-[16px] font-semibold text-charcoal leading-tight mt-0.5">
-                            10 g
+                            11 g
                           </p>
                         </div>
                       </div>
@@ -905,13 +905,16 @@ export function HomePage() {
               </p>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-[820px] mx-auto">
-              <div className="rounded-[24px] bg-card border border-line p-8">
-                <h3 className="font-display text-[26px] text-charcoal">Ücretsiz</h3>
-                <p className="mt-2.5 text-[15px] text-muted leading-relaxed">
-                  Her gün 1 fotoğraf, 1 yazılı ve 1 sesli analiz.
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-[1040px] mx-auto">
+              <div className="rounded-[24px] bg-card border border-line p-7 flex flex-col">
+                <h3 className="font-display text-[25px] text-charcoal">Ücretsiz</h3>
+                <p className="mt-3 text-[28px] font-semibold text-charcoal tabular-nums leading-tight">
+                  0 TL
                 </p>
-                <ul className="mt-6 space-y-2.5 text-[14px] text-charcoal">
+                <p className="mt-1 text-[13px] text-muted">
+                  Her gün ücretsiz haklarla başla
+                </p>
+                <ul className="mt-6 space-y-2.5 text-[14px] text-charcoal flex-1">
                   <li className="flex items-start gap-2.5">
                     <Check className="w-4 h-4 text-olive mt-0.5 shrink-0" aria-hidden="true" />
                     <span>Günde 1 fotoğraf analizi</span>
@@ -922,21 +925,24 @@ export function HomePage() {
                   </li>
                   <li className="flex items-start gap-2.5">
                     <Check className="w-4 h-4 text-olive mt-0.5 shrink-0" aria-hidden="true" />
-                    <span>Son öğünleri tek dokunuşla tekrarlama</span>
+                    <span>Tekrar öğün ekleme ve ilerleme takibi ücretsiz</span>
                   </li>
                 </ul>
               </div>
 
-              <div className="rounded-[24px] bg-card border border-charcoal/40 p-8">
-                <h3 className="font-display text-[26px] text-charcoal">Premium</h3>
-                <p className="mt-2.5 text-[15px] text-muted leading-relaxed">
-                  Günde 5 fotoğraf, sınırsız yazılı ve sesli analiz. Yıllık planda
-                  ilk 1 hafta ücretsiz.
+              <div className="rounded-[24px] bg-card border border-line p-7 flex flex-col">
+                <h3 className="font-display text-[25px] text-charcoal">
+                  Premium Aylık
+                </h3>
+                <p className="mt-3 text-[28px] font-semibold text-charcoal tabular-nums leading-tight">
+                  199,99 TL{' '}
+                  <span className="text-[15px] font-normal text-muted">/ ay</span>
                 </p>
-                <ul className="mt-6 space-y-2.5 text-[14px] text-charcoal">
+                <p className="mt-1 text-[13px] text-muted">Deneme süresi yok</p>
+                <ul className="mt-6 space-y-2.5 text-[14px] text-charcoal flex-1">
                   <li className="flex items-start gap-2.5">
                     <Check className="w-4 h-4 text-terracotta mt-0.5 shrink-0" aria-hidden="true" />
-                    <span>Günde 5 fotoğraf analizi</span>
+                    <span>Günde 5 fotoğraf analizi (adil kullanım sınırı)</span>
                   </li>
                   <li className="flex items-start gap-2.5">
                     <Check className="w-4 h-4 text-terracotta mt-0.5 shrink-0" aria-hidden="true" />
@@ -944,11 +950,46 @@ export function HomePage() {
                   </li>
                   <li className="flex items-start gap-2.5">
                     <Check className="w-4 h-4 text-terracotta mt-0.5 shrink-0" aria-hidden="true" />
-                    <span>Yıllık planda ilk 1 hafta ücretsiz</span>
+                    <span>İstediğin zaman iptal edebilirsin</span>
+                  </li>
+                </ul>
+              </div>
+
+              <div className="relative rounded-[24px] bg-card border-2 border-terracotta p-7 flex flex-col">
+                <span className="absolute -top-3 left-7 rounded-full bg-terracotta text-cream text-[11px] font-medium px-3 py-1">
+                  Önerilen · 7 gün ücretsiz deneme
+                </span>
+                <h3 className="font-display text-[25px] text-charcoal">
+                  Premium Yıllık
+                </h3>
+                <p className="mt-3 text-[28px] font-semibold text-charcoal tabular-nums leading-tight">
+                  899,99 TL{' '}
+                  <span className="text-[15px] font-normal text-muted">/ yıl</span>
+                </p>
+                <p className="mt-1 text-[13px] text-muted tabular-nums">
+                  7 gün ücretsiz deneme · Ayda yaklaşık 75 TL
+                </p>
+                <ul className="mt-6 space-y-2.5 text-[14px] text-charcoal flex-1">
+                  <li className="flex items-start gap-2.5">
+                    <Check className="w-4 h-4 text-terracotta mt-0.5 shrink-0" aria-hidden="true" />
+                    <span>Günde 5 fotoğraf analizi (adil kullanım sınırı)</span>
+                  </li>
+                  <li className="flex items-start gap-2.5">
+                    <Check className="w-4 h-4 text-terracotta mt-0.5 shrink-0" aria-hidden="true" />
+                    <span>Sınırsız yazılı ve sesli analiz</span>
+                  </li>
+                  <li className="flex items-start gap-2.5">
+                    <Check className="w-4 h-4 text-terracotta mt-0.5 shrink-0" aria-hidden="true" />
+                    <span>7 gün ücretsiz deneme dahil</span>
                   </li>
                 </ul>
               </div>
             </div>
+
+            <p className="mt-5 text-center text-[12px] text-muted max-w-[680px] mx-auto leading-relaxed">
+              Tüm ödemeler Apple App Store üzerinden alınır. Abonelik mevcut dönemin
+              bitiminden en az 24 saat önce iptal edilmedikçe otomatik yenilenir.
+            </p>
           </div>
         </div>
       </section>

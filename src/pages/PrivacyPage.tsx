@@ -1,4 +1,4 @@
-import { SUPPORT_EMAIL } from '../config';
+import { SITE_NAME, SUPPORT_EMAIL } from '../config';
 import { Link } from '../router';
 
 export function PrivacyPage() {
@@ -9,51 +9,81 @@ export function PrivacyPage() {
           Ana sayfa
         </Link>
         <span aria-hidden="true">/</span>
-        <span className="text-charcoal">Gizlilik politikası</span>
+        <span className="text-charcoal">KVKK Aydınlatma Metni</span>
       </nav>
 
       <h1 className="font-display text-[34px] sm:text-[44px] leading-[1.1] tracking-[-0.02em] text-charcoal">
-        Gizlilik politikası
+        KVKK Aydınlatma Metni
       </h1>
-      <p className="mt-4 text-[16px] text-muted leading-relaxed">
-        Bu sayfa yayın öncesinde hazırlanmış bir yer tutucudur. Nihai gizlilik
-        politikası metni uygulama App Store&apos;a çıkmadan önce güncellenecektir.
+      <p className="mt-4 text-[16px] text-muted leading-relaxed max-w-[65ch]">
+        Bu aydınlatma metni, {SITE_NAME} web sitesi ve bekleme listesi kapsamında
+        işlenen kişisel verilere ilişkin sade bir bilgilendirmedir. Uygulama içi veri
+        işleme detayları için{' '}
+        <Link
+          href="/privacy"
+          className="text-terracotta underline underline-offset-2 hover:text-terracotta-dark transition-colors"
+        >
+          Genel Gizlilik Politikası
+        </Link>{' '}
+        sayfasını inceleyebilirsin.
       </p>
 
-      <div className="mt-10 space-y-9 border-t border-line pt-8">
+      <div id="aydinlatma-metni" className="mt-10 space-y-9 border-t border-line pt-8 scroll-mt-24">
         <section>
           <h2 className="font-display text-[24px] text-charcoal">
-            Uygulama ve fotoğraflar
+            1. Veri sorumlusu
           </h2>
           <p className="mt-3 text-[16px] text-muted leading-relaxed max-w-[65ch]">
-            Fotoğrafın yalnızca yemeği tanımak için analiz edilir ve analiz bitince
-            saklanmaz. Uygulamada sadece öğün bilgisi tutulur: yemeğin adı, gramı,
-            kalorisi ve makroları.
-          </p>
-        </section>
-
-        <section id="aydinlatma-metni" className="scroll-mt-24">
-          <h2 className="font-display text-[24px] text-charcoal">
-            Aydınlatma Metni
-          </h2>
-          <p className="mt-3 text-[16px] text-muted leading-relaxed max-w-[65ch]">
-            Bekleme listesi formu aracılığıyla paylaştığın e-posta adresi ve isteğe
-            bağlı tercih bilgisi, yalnızca Porsiyonum AI yayına girdiğinde sana haber
-            vermek ve ürün geliştirmek amacıyla işlenecektir.
-          </p>
-          <p className="mt-3 text-[15px] text-muted leading-relaxed max-w-[65ch]">
-            [Buraya veri sorumlusu unvanı, işleme amacı, hukuki sebep, saklama süresi ve
-            başvuru haklarını içeren nihai KVKK Aydınlatma Metni eklenecektir.]
-          </p>
-        </section>
-
-        <section>
-          <h2 className="font-display text-[24px] text-charcoal">İletişim</h2>
-          <p className="mt-3 text-[16px] text-muted leading-relaxed">
-            Soruların ve veri taleplerin için{' '}
+            {SITE_NAME} — İletişim:{' '}
             <a
               href={`mailto:${SUPPORT_EMAIL}`}
-              className="text-charcoal underline underline-offset-2 hover:text-terracotta"
+              className="text-charcoal underline underline-offset-2 hover:text-terracotta transition-colors"
+            >
+              {SUPPORT_EMAIL}
+            </a>
+          </p>
+        </section>
+
+        <section>
+          <h2 className="font-display text-[24px] text-charcoal">
+            2. İşlenen veriler
+          </h2>
+          <p className="mt-3 text-[16px] text-muted leading-relaxed max-w-[65ch]">
+            Bekleme listesi için bıraktığın e-posta adresi ve siteyi kullanırken oluşan
+            temel teknik erişim kayıtları.
+          </p>
+        </section>
+
+        <section>
+          <h2 className="font-display text-[24px] text-charcoal">
+            3. İşleme amacı
+          </h2>
+          <p className="mt-3 text-[16px] text-muted leading-relaxed max-w-[65ch]">
+            Uygulama yayına çıktığında sana haber vermek, sorularını yanıtlamak ve site
+            güvenliğini sağlamak.
+          </p>
+        </section>
+
+        <section>
+          <h2 className="font-display text-[24px] text-charcoal">
+            4. Paylaşım ve saklama
+          </h2>
+          <p className="mt-3 text-[16px] text-muted leading-relaxed max-w-[65ch]">
+            Verilerin reklam amacıyla satılmaz ve paylaşılmaz; yalnızca hizmetin
+            gerektirdiği altyapı sağlayıcılarıyla sınırlı olarak işlenir. İşleme amacı
+            ortadan kalktığında veya talebin üzerine silinir.
+          </p>
+        </section>
+
+        <section>
+          <h2 className="font-display text-[24px] text-charcoal">
+            5. KVKK kapsamındaki hakların
+          </h2>
+          <p className="mt-3 text-[16px] text-muted leading-relaxed max-w-[65ch]">
+            KVKK madde 11 kapsamındaki bilgi talep etme, düzeltme ve silme hakların için{' '}
+            <a
+              href={`mailto:${SUPPORT_EMAIL}`}
+              className="text-charcoal underline underline-offset-2 hover:text-terracotta transition-colors"
             >
               {SUPPORT_EMAIL}
             </a>{' '}
@@ -62,9 +92,10 @@ export function PrivacyPage() {
         </section>
 
         <p className="text-[13px] text-muted pt-4 border-t border-line">
-          Son güncelleme: 28 Aralık 2026
+          Son güncelleme: 30 Aralık 2026
         </p>
       </div>
     </article>
   );
 }
+

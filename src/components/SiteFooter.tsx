@@ -81,22 +81,14 @@ export function SiteFooter() {
                   {SUPPORT_EMAIL}
                 </a>
               </li>
-              <li className="flex items-center gap-4 pt-1">
+              <li>
                 <a
                   href={SOCIAL_LINKS.instagram}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="hover:text-charcoal transition-colors"
                 >
-                  Instagram
-                </a>
-                <a
-                  href={SOCIAL_LINKS.tiktok}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="hover:text-charcoal transition-colors"
-                >
-                  TikTok
+                  Instagram · @porsiyonum.ai
                 </a>
               </li>
             </ul>

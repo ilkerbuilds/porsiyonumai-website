@@ -13,8 +13,7 @@ export const WAITLIST_ENDPOINT =
 export const SUPPORT_EMAIL = 'support@porsiyonum.app';
 
 export const SOCIAL_LINKS = {
-  instagram: 'https://instagram.com/porsiyonum.app',
-  tiktok: 'https://tiktok.com/@porsiyonum.app',
+  instagram: 'https://instagram.com/porsiyonum.ai',
 };
 
 export const ASSET_PATHS = {

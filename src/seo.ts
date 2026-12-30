@@ -4,6 +4,7 @@ import {
   LAUNCHED,
   SITE_NAME,
   SITE_URL,
+  SOCIAL_LINKS,
   SUPPORT_EMAIL,
 } from './config';
 import { ALL_FAQS, HOME_FAQS, type FaqItem } from './data/faqs';
@@ -64,8 +65,8 @@ function foodFaqItems(food: FoodRecord): FaqItem[] {
   return [
     {
       id: `${food.slug}-kac-kalori`,
-      question: `1 ${food.porsiyon_etiketi} ${lower} kaç kalori?`,
-      answer: `1 ${food.porsiyon_etiketi} (${food.porsiyon_g} g) ${lower} yaklaşık ${food.kcal} kaloridir.`,
+      question: `${food.porsiyon_etiketi} ${lower} kaç kalori?`,
+      answer: `${food.porsiyon_etiketi} (${food.porsiyon_g} g) ${lower} yaklaşık ${food.kcal} kaloridir.`,
     },
     {
       id: `${food.slug}-diyet`,
@@ -75,7 +76,7 @@ function foodFaqItems(food: FoodRecord): FaqItem[] {
     {
       id: `${food.slug}-protein`,
       question: `${food.ad} ne kadar protein içerir?`,
-      answer: `1 ${food.porsiyon_etiketi} ${lower} yaklaşık ${food.protein_g} g protein, ${food.karbonhidrat_g} g karbonhidrat ve ${food.yag_g} g yağ içerir.`,
+      answer: `${food.porsiyon_etiketi} ${lower} yaklaşık ${food.protein_g} g protein, ${food.karbonhidrat_g} g karbonhidrat ve ${food.yag_g} g yağ içerir.`,
     },
   ];
 }
@@ -139,6 +140,7 @@ export function getRouteMeta(pathname: string): RouteMeta {
           url: `${SITE_URL}/`,
           logo: `${SITE_URL}${ASSET_PATHS.favicon512}`,
           email: SUPPORT_EMAIL,
+          sameAs: [SOCIAL_LINKS.instagram],
         },
         mobileApp,
         faqSchema(HOME_FAQS),
@@ -205,7 +207,7 @@ export function getRouteMeta(pathname: string): RouteMeta {
     if (food) {
       const lower = food.ad.toLocaleLowerCase('tr-TR');
       const img = FOOD_IMAGES_BY_SLUG[food.slug];
-      const description = `1 ${food.porsiyon_etiketi} ${lower} yaklaşık ${food.kcal} kalori. Protein, karbonhidrat ve yağ değerleri, 100 gramdaki kalori ve kaloriyi etkileyen faktörler.`;
+      const description = `${food.porsiyon_etiketi} ${lower} yaklaşık ${food.kcal} kalori. Protein, karbonhidrat ve yağ değerleri, 100 gramdaki kalori ve kaloriyi etkileyen faktörler.`;
       return {
         title: `${food.ad} Kaç Kalori? Porsiyon ve Besin Değerleri | Porsiyonum AI`,
         description,
@@ -285,16 +287,16 @@ export function getRouteMeta(pathname: string): RouteMeta {
 
   if (clean === '/gizlilik') {
     return {
-      title: 'Gizlilik Politikası ve Aydınlatma Metni | Porsiyonum AI',
+      title: 'KVKK Aydınlatma Metni | Porsiyonum AI',
       description:
-        'Porsiyonum AI gizlilik politikası, fotoğraf işleme prensipleri ve bekleme listesi Aydınlatma Metni.',
+        'Porsiyonum AI web sitesi ve bekleme listesi kapsamında işlenen kişisel verilere ilişkin KVKK Aydınlatma Metni.',
       canonical: `${SITE_URL}/gizlilik`,
-      ogType: 'website',
+      ogType: 'article',
       ogImage: ASSET_PATHS.ogImage,
       jsonLd: [
         breadcrumbSchema([
           { name: 'Ana sayfa', path: '/' },
-          { name: 'Gizlilik politikası', path: '/gizlilik' },
+          { name: 'KVKK Aydınlatma Metni', path: '/gizlilik' },
         ]),
       ],
     };
