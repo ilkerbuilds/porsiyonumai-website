@@ -46,7 +46,7 @@ export function CtaButton({
         ? 'min-h-[52px] px-7 py-3 text-[15px]'
         : 'min-h-[56px] px-8 py-3.5 text-base';
 
-  const baseClasses = `inline-flex items-center justify-center gap-2.5 rounded-full font-medium transition-colors duration-150 whitespace-nowrap shrink-0 cursor-pointer ${
+  const baseClasses = `btn-press inline-flex items-center justify-center gap-2.5 rounded-full font-medium whitespace-nowrap shrink-0 cursor-pointer ${
     fullWidth ? 'w-full' : ''
   } ${sizeClasses} ${className}`;
 

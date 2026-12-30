@@ -91,6 +91,7 @@ export function getStaticRoutes(): string[] {
     '/nasil-hesapliyoruz',
     '/kalori',
     '/abonelik',
+    '/privacy',
     '/gizlilik',
     '/kosullar',
   ];
@@ -260,6 +261,23 @@ export function getRouteMeta(pathname: string): RouteMeta {
         breadcrumbSchema([
           { name: 'Ana sayfa', path: '/' },
           { name: 'Abonelik', path: '/abonelik' },
+        ]),
+      ],
+    };
+  }
+
+  if (clean === '/privacy') {
+    return {
+      title: 'Gizlilik politikası · Porsiyonum AI',
+      description:
+        'Porsiyonum AI uygulamasında hangi verilerin tutulduğu, fotoğrafların ve ses kayıtlarının nasıl işlendiği, abonelik, reklam ve hesap silme bilgileri.',
+      canonical: `${SITE_URL}/privacy`,
+      ogType: 'article',
+      ogImage: ASSET_PATHS.ogImage,
+      jsonLd: [
+        breadcrumbSchema([
+          { name: 'Ana sayfa', path: '/' },
+          { name: 'Gizlilik politikası', path: '/privacy' },
         ]),
       ],
     };

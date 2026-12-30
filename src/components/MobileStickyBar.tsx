@@ -18,7 +18,7 @@ export function MobileStickyBar() {
 
   return (
     <div
-      className="md:hidden fixed bottom-0 inset-x-0 z-30 bg-cream/95 backdrop-blur-sm border-t border-line px-4 py-2.5 flex items-center justify-between gap-3"
+      className="sticky-bar-enter md:hidden fixed bottom-0 inset-x-0 z-30 bg-cream/95 backdrop-blur-sm border-t border-line px-4 py-2.5 flex items-center justify-between gap-3"
       style={{ paddingBottom: 'max(0.625rem, env(safe-area-inset-bottom))' }}
     >
       <div className="min-w-0">

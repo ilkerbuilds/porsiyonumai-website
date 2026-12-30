@@ -156,12 +156,12 @@ export function WaitlistModal() {
       aria-labelledby="waitlist-modal-title"
     >
       <div
-        className="absolute inset-0 bg-charcoal/45 backdrop-blur-[2px]"
+        className="modal-backdrop-enter absolute inset-0 bg-charcoal/45 backdrop-blur-[2px]"
         onClick={closeWaitlist}
         aria-hidden="true"
       />
 
-      <div className="relative z-10 w-full max-w-[460px] rounded-t-[24px] sm:rounded-[24px] bg-card border border-line p-6 sm:p-8 max-h-[92vh] overflow-y-auto">
+      <div className="modal-sheet-enter relative z-10 w-full max-w-[460px] rounded-t-[24px] sm:rounded-[24px] bg-card border border-line p-6 sm:p-8 max-h-[92vh] overflow-y-auto">
         <div className="flex items-start justify-between gap-4 mb-5">
           <div>
             <h2
@@ -178,7 +178,7 @@ export function WaitlistModal() {
             type="button"
             onClick={closeWaitlist}
             aria-label="Formu kapat"
-            className="min-w-[40px] min-h-[40px] -mr-2 -mt-1 inline-flex items-center justify-center rounded-full text-muted hover:text-charcoal hover:bg-sand transition-colors cursor-pointer shrink-0"
+            className="btn-press min-w-[40px] min-h-[40px] -mr-2 -mt-1 inline-flex items-center justify-center rounded-full text-muted hover:text-charcoal hover:bg-sand cursor-pointer shrink-0"
           >
             <X className="w-5 h-5" />
           </button>
@@ -197,7 +197,7 @@ export function WaitlistModal() {
             <button
               type="button"
               onClick={closeWaitlist}
-              className="mt-6 w-full min-h-[52px] rounded-full bg-sand text-charcoal font-medium text-[15px] hover:bg-line transition-colors cursor-pointer"
+              className="btn-press mt-6 w-full min-h-[52px] rounded-full bg-sand text-charcoal font-medium text-[15px] hover:bg-line cursor-pointer"
             >
               Siteye dön
             </button>
@@ -300,7 +300,7 @@ export function WaitlistModal() {
             <button
               type="submit"
               disabled={submitState.status === 'submitting'}
-              className="w-full min-h-[52px] px-6 rounded-full bg-terracotta text-cream font-medium text-[15px] hover:bg-terracotta-dark disabled:opacity-70 disabled:cursor-not-allowed transition-colors cursor-pointer"
+              className="btn-press w-full min-h-[52px] px-6 rounded-full bg-terracotta text-cream font-medium text-[15px] hover:bg-terracotta-dark disabled:opacity-70 disabled:cursor-not-allowed cursor-pointer"
             >
               {submitState.status === 'submitting'
                 ? 'Gönderiliyor…'

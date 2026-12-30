@@ -346,7 +346,7 @@ export function HomePage() {
   return (
     <div>
       {/* 1. Hero — çift iPhone + el çizimi ok akışı */}
-      <section className="max-w-[1160px] mx-auto px-4 sm:px-6 pt-10 sm:pt-14 lg:pt-16 pb-16 sm:pb-24 overflow-hidden">
+      <section className="max-w-[1160px] mx-auto px-4 sm:px-6 pt-10 sm:pt-14 lg:pt-16 pb-16 sm:pb-24 overflow-x-clip">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
           <div className="lg:col-span-5 max-w-[500px]">
             <h1 className="font-display font-semibold text-charcoal tracking-[-0.03em] leading-[1.06] text-[clamp(2.5rem,5vw,4.1rem)]">
@@ -367,7 +367,7 @@ export function HomePage() {
             <div className="relative flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-2 lg:gap-3 w-full max-w-[660px]">
               {/* Telefon 1: Kamera / Tarama */}
               <div
-                className="w-[248px] sm:w-[238px] lg:w-[258px] shrink-0 rounded-[40px] bg-charcoal p-[9px] shadow-[0_24px_56px_-28px_rgba(51,45,41,0.42)] sm:-rotate-[2.5deg] sm:translate-y-4"
+                className="w-full max-w-[248px] sm:max-w-[238px] lg:max-w-[258px] shrink-0 rounded-[40px] bg-charcoal p-[9px] shadow-[0_24px_56px_-28px_rgba(51,45,41,0.42)] sm:-rotate-[2.5deg] sm:translate-y-4"
                 aria-label="Porsiyonum AI kamera tarama ekranı örneği"
               >
                 <div className="relative rounded-[32px] overflow-hidden bg-charcoal aspect-[9/19]">
@@ -445,7 +445,7 @@ export function HomePage() {
 
               {/* Telefon 2: Analiz Sonucu */}
               <div
-                className="w-[262px] sm:w-[254px] lg:w-[274px] shrink-0 rounded-[40px] bg-charcoal p-[9px] shadow-[0_24px_56px_-28px_rgba(51,45,41,0.42)] sm:rotate-[2deg] sm:-translate-y-4"
+                className="w-full max-w-[262px] sm:max-w-[254px] lg:max-w-[274px] shrink-0 rounded-[40px] bg-charcoal p-[9px] shadow-[0_24px_56px_-28px_rgba(51,45,41,0.42)] sm:rotate-[2deg] sm:-translate-y-4"
                 aria-label="Porsiyonum AI analiz sonuç ekranı örneği"
               >
                 <div className="rounded-[32px] bg-cream overflow-hidden flex flex-col aspect-[9/19]">
@@ -556,13 +556,15 @@ export function HomePage() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
             {/* Sol: seçili özelliğe göre değişen telefon ekranı */}
             <div className="lg:col-span-5 flex justify-center">
-              <div className="w-[290px] sm:w-[312px] rounded-[44px] bg-charcoal p-[10px] shadow-[0_24px_60px_-30px_rgba(51,45,41,0.38)]">
+              <div className="w-full max-w-[290px] sm:max-w-[312px] rounded-[44px] bg-charcoal p-[10px] shadow-[0_24px_60px_-30px_rgba(51,45,41,0.38)]">
                 <div className="rounded-[34px] bg-cream overflow-hidden flex flex-col h-[535px]">
                   <div className="pt-3 pb-1 flex items-center justify-center shrink-0">
                     <div className="h-[21px] w-[82px] rounded-full bg-charcoal" />
                   </div>
                   <div className="flex-1 min-h-0">
-                    <FeaturePhoneScreen active={activeFeature} />
+                    <div key={activeFeature} className="h-full panel-enter">
+                      <FeaturePhoneScreen active={activeFeature} />
+                    </div>
                   </div>
                 </div>
               </div>
@@ -578,7 +580,7 @@ export function HomePage() {
                     type="button"
                     onClick={() => setActiveFeature(item.key)}
                     aria-pressed={isSelected}
-                    className={`w-full text-left rounded-[22px] p-6 sm:p-7 transition-colors duration-150 cursor-pointer border ${
+                    className={`btn-press w-full text-left rounded-[22px] p-6 sm:p-7 cursor-pointer border ${
                       isSelected
                         ? 'bg-card border-charcoal'
                         : 'bg-card/70 border-line hover:border-charcoal/35'
@@ -654,7 +656,7 @@ export function HomePage() {
       </section>
 
       {/* 4. Sade Spotlight (Referanstaki geniş ekran vurgusunun açık tema & Porsiyonum uyarlaması) */}
-      <section className="border-t border-line py-16 sm:py-24 overflow-hidden">
+      <section className="border-t border-line py-16 sm:py-24 overflow-x-clip">
         <div className="max-w-[1160px] mx-auto px-4 sm:px-6">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
             <div className="lg:col-span-6">
@@ -697,7 +699,7 @@ export function HomePage() {
 
             {/* Sağda büyük kırpılmış sıcak ekran örneği */}
             <div className="lg:col-span-6 flex justify-center lg:justify-end">
-              <div className="w-[310px] sm:w-[340px] rounded-[46px] bg-charcoal p-[11px] shadow-[0_28px_64px_-28px_rgba(51,45,41,0.38)] lg:rotate-[2deg]">
+              <div className="w-full max-w-[310px] sm:max-w-[340px] rounded-[46px] bg-charcoal p-[11px] shadow-[0_28px_64px_-28px_rgba(51,45,41,0.38)] lg:rotate-[2deg]">
                 <div className="rounded-[35px] bg-cream overflow-hidden p-4 pb-6">
                   <div className="flex justify-center pb-4">
                     <div className="h-[22px] w-[86px] rounded-full bg-charcoal" />
@@ -816,7 +818,7 @@ export function HomePage() {
       </section>
 
       {/* 5. Evdeki tabaktan restorandaki menüye (sadece gerçek fotoğraflar, çizim kutucuğu yok) */}
-      <section className="border-t border-line py-16 sm:py-24 overflow-hidden">
+      <section className="border-t border-line py-16 sm:py-24 overflow-x-clip">
         <div className="max-w-[1160px] mx-auto px-4 sm:px-6">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
             <div className="max-w-[600px]">
@@ -836,7 +838,7 @@ export function HomePage() {
             </Link>
           </div>
 
-          <div className="flex sm:grid sm:grid-cols-2 lg:grid-cols-3 gap-5 overflow-x-auto sm:overflow-visible no-scrollbar snap-x snap-mandatory pb-2 sm:pb-0 -mx-4 px-4 sm:mx-0 sm:px-0">
+          <div className="flex sm:grid sm:grid-cols-2 lg:grid-cols-3 gap-5 overflow-x-auto sm:overflow-visible no-scrollbar snap-x snap-mandatory pb-2 sm:pb-0 max-w-full overscroll-x-contain">
             {PHOTO_SHOWCASE_DISHES.map((dish) => (
               <DishPhotoCard key={dish.slug} dish={dish} />
             ))}

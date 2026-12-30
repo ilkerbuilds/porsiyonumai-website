@@ -1,4 +1,4 @@
-import { useEffect } from 'react';
+import { useEffect, useRef } from 'react';
 import { RouterProvider, useRouter } from './router';
 import { applyHeadMetaClient } from './seo';
 import { WaitlistProvider } from './components/WaitlistContext';
@@ -13,11 +13,19 @@ import { CalorieGuidePage } from './pages/CalorieGuidePage';
 import { FoodDetailPage } from './pages/FoodDetailPage';
 import { SubscriptionPage } from './pages/SubscriptionPage';
 import { PrivacyPage } from './pages/PrivacyPage';
+import { PrivacyPolicyPage } from './pages/PrivacyPolicyPage';
 import { TermsPage } from './pages/TermsPage';
 import { NotFoundPage } from './pages/NotFoundPage';
 
 function PageContent() {
   const { pathname } = useRouter();
+  const prevPathRef = useRef(pathname);
+  const hasNavigatedRef = useRef(false);
+
+  if (prevPathRef.current !== pathname) {
+    hasNavigatedRef.current = true;
+    prevPathRef.current = pathname;
+  }
 
   useEffect(() => {
     applyHeadMetaClient(pathname);
@@ -37,6 +45,8 @@ function PageContent() {
     view = <FoodDetailPage slug={slug} />;
   } else if (pathname === '/abonelik') {
     view = <SubscriptionPage />;
+  } else if (pathname === '/privacy') {
+    view = <PrivacyPolicyPage />;
   } else if (pathname === '/gizlilik') {
     view = <PrivacyPage />;
   } else if (pathname === '/kosullar') {
@@ -44,9 +54,13 @@ function PageContent() {
   }
 
   return (
-    <div className="min-h-screen flex flex-col bg-cream text-charcoal">
+    <div className="min-h-screen w-full max-w-full flex flex-col bg-cream text-charcoal overflow-x-clip">
       <SiteHeader />
-      <main className="flex-1">{view}</main>
+      <main className="flex-1 w-full max-w-full overflow-x-clip">
+        <div key={pathname} className={hasNavigatedRef.current ? 'page-enter' : undefined}>
+          {view}
+        </div>
+      </main>
       <SiteFooter />
       <MobileStickyBar />
       <WaitlistModal />

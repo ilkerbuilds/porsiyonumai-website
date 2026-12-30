@@ -50,8 +50,16 @@ export function SiteFooter() {
             <p className="font-medium text-charcoal">Yasal</p>
             <ul className="space-y-2 text-muted">
               <li>
-                <Link href="/gizlilik" className="hover:text-charcoal transition-colors">
-                  Gizlilik politikası
+                <Link href="/privacy" className="hover:text-charcoal transition-colors">
+                  Gizlilik Politikası
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/gizlilik#aydinlatma-metni"
+                  className="hover:text-charcoal transition-colors"
+                >
+                  Aydınlatma Metni
                 </Link>
               </li>
               <li>

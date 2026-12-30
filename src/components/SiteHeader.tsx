@@ -59,7 +59,7 @@ export function SiteHeader() {
             aria-expanded={menuOpen}
             aria-controls="mobile-nav-drawer"
             aria-label={menuOpen ? 'Menüyü kapat' : 'Menüyü aç'}
-            className="md:hidden min-w-[44px] min-h-[44px] inline-flex items-center justify-center rounded-full text-charcoal hover:bg-sand transition-colors cursor-pointer"
+            className="btn-press md:hidden min-w-[44px] min-h-[44px] inline-flex items-center justify-center rounded-full text-charcoal hover:bg-sand cursor-pointer"
           >
             {menuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
           </button>
@@ -70,7 +70,7 @@ export function SiteHeader() {
         <nav
           id="mobile-nav-drawer"
           aria-label="Mobil menü"
-          className="md:hidden border-t border-line bg-cream px-4 pb-5 pt-3"
+          className="drawer-enter md:hidden border-t border-line bg-cream px-4 pb-5 pt-3"
         >
           <ul className="space-y-1">
             {NAV_ITEMS.map((item) => {

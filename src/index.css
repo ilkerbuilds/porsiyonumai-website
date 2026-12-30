@@ -30,13 +30,20 @@
 html {
   scroll-behavior: smooth;
   background-color: #f8f3eb;
+  overflow-x: clip;
+  max-width: 100%;
+  overscroll-behavior-x: none;
 }
 
 body {
   background-color: #f8f3eb;
   color: #332d29;
-  overflow-x: hidden;
+  overflow-x: clip;
+  max-width: 100%;
+  width: 100%;
   min-height: 100vh;
+  overscroll-behavior-x: none;
+  touch-action: pan-y;
 }
 
 h1,
@@ -61,6 +68,8 @@ h2 {
 .no-scrollbar {
   scrollbar-width: none;
   -ms-overflow-style: none;
+  touch-action: pan-x pan-y;
+  overscroll-behavior-x: contain;
 }
 
 .no-scrollbar::-webkit-scrollbar {
@@ -83,6 +92,121 @@ h2 {
   overflow: hidden;
   opacity: 0;
   pointer-events: none;
+}
+
+/* Hafif, GPU hızlandırmalı geçiş animasyonları */
+@keyframes page-enter {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 10px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes panel-enter {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 8px, 0) scale(0.99);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes backdrop-enter {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes modal-sheet-enter {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 20px, 0) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes drawer-enter {
+  from {
+    opacity: 0;
+    transform: translate3d(0, -8px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes sticky-bar-enter {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 16px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.page-enter {
+  animation: page-enter 300ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.panel-enter {
+  animation: panel-enter 260ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.modal-backdrop-enter {
+  animation: backdrop-enter 200ms ease-out both;
+}
+
+.modal-sheet-enter {
+  animation: modal-sheet-enter 260ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.drawer-enter {
+  animation: drawer-enter 220ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.sticky-bar-enter {
+  animation: sticky-bar-enter 240ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+/* Dokunsal buton tepkisi */
+.btn-press {
+  transition:
+    transform 160ms cubic-bezier(0.16, 1, 0.3, 1),
+    background-color 160ms ease,
+    border-color 160ms ease,
+    color 160ms ease,
+    box-shadow 160ms ease;
+  will-change: transform;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .btn-press:hover:not(:disabled) {
+    transform: translate3d(0, -1px, 0);
+  }
+}
+
+.btn-press:active:not(:disabled) {
+  transform: scale(0.965);
+}
+
+/* SSS akordeon açılış yumuşaması */
+details[open] > p {
+  animation: panel-enter 220ms cubic-bezier(0.16, 1, 0.3, 1) both;
 }
 
 @media (prefers-reduced-motion: reduce) {
