@@ -27,11 +27,7 @@ export function MobileStickyBar() {
         </p>
         <p className="text-[11px] text-muted truncate">{getModeNote()}</p>
       </div>
-      <CtaButton
-        location="sabit_bar"
-        size="sm"
-        className="min-h-[42px] px-4 text-[13px]"
-      />
+      <CtaButton location="sabit_bar" size="sm" />
     </div>
   );
 }

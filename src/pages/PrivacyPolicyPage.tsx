@@ -3,7 +3,7 @@ import { Link } from '../router';
 
 export function PrivacyPolicyPage() {
   return (
-    <article className="max-w-[680px] mx-auto px-5 sm:px-6 pt-12 sm:pt-16 pb-16 text-[#332D29]">
+    <article className="max-w-[680px] mx-auto px-5 sm:px-6 pt-12 sm:pt-16 pb-16 text-[#332D29] break-words">
       <header className="pb-8 border-b border-line">
         <Link
           href="/"

@@ -4,7 +4,7 @@ import { CtaButton } from '../components/CtaButton';
 
 export function HowWeCalculatePage() {
   return (
-    <article className="max-w-[780px] mx-auto px-4 sm:px-6 pt-10 sm:pt-14 pb-10">
+    <article className="max-w-[780px] mx-auto px-5 sm:px-6 pt-10 sm:pt-14 pb-10 break-words">
       <nav aria-label="Sayfa yolu" className="text-[13px] text-muted mb-6 flex items-center gap-2">
         <Link href="/" className="hover:text-charcoal transition-colors">
           Ana sayfa

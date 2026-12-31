@@ -33,6 +33,8 @@ html {
   overflow-x: clip;
   max-width: 100%;
   overscroll-behavior-x: none;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
 }
 
 body {
@@ -44,6 +46,7 @@ body {
   min-height: 100vh;
   overscroll-behavior-x: none;
   touch-action: pan-y;
+  overflow-wrap: break-word;
 }
 
 h1,

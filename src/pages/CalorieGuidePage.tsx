@@ -127,7 +127,7 @@ export function CalorieGuidePage() {
           value={query}
           onChange={(e) => setQuery(e.target.value)}
           placeholder="Yemek ara (ör. lahmacun, mantı, steak)"
-          className="w-full min-h-[52px] pl-11 pr-4 rounded-xl bg-sand border border-line text-charcoal placeholder:text-muted/80 text-[15px] focus:outline-none focus:border-terracotta transition-colors"
+          className="w-full min-h-[52px] pl-11 pr-4 rounded-xl bg-sand border border-line text-charcoal placeholder:text-muted/80 text-[16px] focus:outline-none focus:border-terracotta transition-colors"
         />
       </div>
 

@@ -41,7 +41,7 @@ export function CtaButton({
 
   const sizeClasses =
     size === 'sm'
-      ? 'min-h-[42px] px-5 py-2 text-sm'
+      ? 'min-h-[42px] px-4 sm:px-5 py-2 text-[13px] sm:text-sm'
       : size === 'md'
         ? 'min-h-[52px] px-7 py-3 text-[15px]'
         : 'min-h-[56px] px-8 py-3.5 text-base';

@@ -56,7 +56,7 @@ function PageContent() {
   return (
     <div className="min-h-screen w-full max-w-full flex flex-col bg-cream text-charcoal overflow-x-clip">
       <SiteHeader />
-      <main className="flex-1 w-full max-w-full overflow-x-clip">
+      <main className="flex-1 min-w-0 w-full max-w-full overflow-x-clip">
         <div key={pathname} className={hasNavigatedRef.current ? 'page-enter' : undefined}>
           {view}
         </div>

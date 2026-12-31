@@ -26,9 +26,14 @@ export function WaitlistModal() {
     const prevOverflow = document.body.style.overflow;
     document.body.style.overflow = 'hidden';
 
-    const timer = window.setTimeout(() => {
-      emailInputRef.current?.focus();
-    }, 80);
+    const shouldAutoFocus =
+      typeof window !== 'undefined' &&
+      window.matchMedia('(pointer: fine)').matches;
+    const timer = shouldAutoFocus
+      ? window.setTimeout(() => {
+          emailInputRef.current?.focus();
+        }, 80)
+      : undefined;
 
     const handleKey = (e: KeyboardEvent) => {
       if (e.key === 'Escape') closeWaitlist();
@@ -37,7 +42,7 @@ export function WaitlistModal() {
 
     return () => {
       document.body.style.overflow = prevOverflow;
-      window.clearTimeout(timer);
+      if (timer !== undefined) window.clearTimeout(timer);
       window.removeEventListener('keydown', handleKey);
     };
   }, [isOpen, closeWaitlist]);
@@ -221,7 +226,7 @@ export function WaitlistModal() {
                 placeholder="ornek@eposta.com"
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
-                className="w-full min-h-[52px] px-4 rounded-xl bg-sand border border-line text-charcoal placeholder:text-muted/70 text-[15px] focus:outline-none focus:border-terracotta transition-colors"
+                className="w-full min-h-[52px] px-4 rounded-xl bg-sand border border-line text-charcoal placeholder:text-muted/70 text-[16px] focus:outline-none focus:border-terracotta transition-colors"
               />
             </div>
 
@@ -238,7 +243,7 @@ export function WaitlistModal() {
                 name="odak"
                 value={focus}
                 onChange={(e) => setFocus(e.target.value)}
-                className="w-full min-h-[52px] px-4 rounded-xl bg-sand border border-line text-charcoal text-[15px] focus:outline-none focus:border-terracotta transition-colors"
+                className="w-full min-h-[52px] px-4 rounded-xl bg-sand border border-line text-charcoal text-[16px] focus:outline-none focus:border-terracotta transition-colors"
               >
                 <option value="">Seçmek istemiyorum</option>
                 {WAITLIST_FOCUS_OPTIONS.map((option) => (
