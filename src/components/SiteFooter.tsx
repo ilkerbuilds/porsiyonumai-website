@@ -91,6 +91,16 @@ export function SiteFooter() {
                   Instagram · @porsiyonum.ai
                 </a>
               </li>
+              <li>
+                <a
+                  href={SOCIAL_LINKS.linkedin}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-charcoal transition-colors"
+                >
+                  LinkedIn · Porsiyonum AI
+                </a>
+              </li>
             </ul>
           </div>
         </div>

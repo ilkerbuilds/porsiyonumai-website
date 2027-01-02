@@ -140,7 +140,7 @@ export function getRouteMeta(pathname: string): RouteMeta {
           url: `${SITE_URL}/`,
           logo: `${SITE_URL}${ASSET_PATHS.favicon512}`,
           email: SUPPORT_EMAIL,
-          sameAs: [SOCIAL_LINKS.instagram],
+          sameAs: [SOCIAL_LINKS.instagram, SOCIAL_LINKS.linkedin],
         },
         mobileApp,
         faqSchema(HOME_FAQS),

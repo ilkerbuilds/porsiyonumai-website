@@ -14,7 +14,7 @@ export const HOME_FAQS: FaqItem[] = [
     id: 'ucretsiz-mi',
     question: 'Uygulama ücretsiz mi?',
     answer:
-      "İndirmesi ücretsiz. Ücretsiz planda her gün 1 fotoğraf, 1 yazılı ve 1 sesli analiz hakkın var. Premium'da günde 5 fotoğraf ve sınırsız yazılı ve sesli analiz; yıllık planda ilk 1 hafta ücretsiz.",
+      "İndirmesi ücretsiz. Ücretsiz planda her gün 1 fotoğraf analizi hakkın var. Premium'da günde 5 fotoğraf ve sınırsız yazılı ve sesli analiz; yıllık planda ilk 1 hafta ücretsiz.",
   },
   {
     id: 'dogruluk',

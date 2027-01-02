@@ -14,6 +14,7 @@ export const SUPPORT_EMAIL = 'support@porsiyonum.app';
 
 export const SOCIAL_LINKS = {
   instagram: 'https://instagram.com/porsiyonum.ai',
+  linkedin: 'https://www.linkedin.com/company/porsiyonum-ai',
 };
 
 export const ASSET_PATHS = {

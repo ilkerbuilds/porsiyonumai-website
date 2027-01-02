@@ -225,7 +225,7 @@ function FeaturePhoneScreen({ active }: { active: FeatureKey }) {
             <span>Dokun ve söyle</span>
           </div>
           <p className="mt-2.5 text-[11px] text-muted text-center">
-            Ücretsiz planda günde 1 yazılı ve 1 sesli · Premium&apos;da sınırsız
+            Yazılı ve sesli analizler Premium&apos;da sınırsız
           </p>
         </div>
       </div>
@@ -901,7 +901,8 @@ export function HomePage() {
                 Planlar
               </h2>
               <p className="mt-2 text-[15px] text-muted">
-                İndirmesi ücretsiz. İhtiyacına göre dilediğin plana geçebilirsin.
+                İndirmesi ücretsiz. Yıllık planda ayda bir fincan kahve fiyatına (~75 TL)
+                öğünlerini zahmetsizce takip et.
               </p>
             </div>
 
@@ -918,10 +919,6 @@ export function HomePage() {
                   <li className="flex items-start gap-2.5">
                     <Check className="w-4 h-4 text-olive mt-0.5 shrink-0" aria-hidden="true" />
                     <span>Günde 1 fotoğraf analizi</span>
-                  </li>
-                  <li className="flex items-start gap-2.5">
-                    <Check className="w-4 h-4 text-olive mt-0.5 shrink-0" aria-hidden="true" />
-                    <span>Günde 1 yazılı ve 1 sesli analiz</span>
                   </li>
                   <li className="flex items-start gap-2.5">
                     <Check className="w-4 h-4 text-olive mt-0.5 shrink-0" aria-hidden="true" />
@@ -967,7 +964,7 @@ export function HomePage() {
                   <span className="text-[15px] font-normal text-muted">/ yıl</span>
                 </p>
                 <p className="mt-1 text-[13px] text-muted tabular-nums">
-                  7 gün ücretsiz deneme · Ayda yaklaşık 75 TL
+                  Ayda yaklaşık 75 TL — bir fincan kahve fiyatına · 7 gün ücretsiz deneme
                 </p>
                 <ul className="mt-6 space-y-2.5 text-[14px] text-charcoal flex-1">
                   <li className="flex items-start gap-2.5">
@@ -1035,7 +1032,10 @@ export function HomePage() {
           <h2 className="font-display text-[32px] sm:text-[46px] leading-[1.1] tracking-[-0.025em] text-charcoal">
             Bugünkü öğünün kaç kalori? Öğrenmesi 3 saniye.
           </h2>
-          <p className="mt-4 text-[15px] text-muted">{getModeNote()}</p>
+          <p className="mt-4 text-[16px] text-muted max-w-[44ch] mx-auto leading-relaxed">
+            Yemeğini saniyeler içinde kaydet, günlük dengeni kolayca koru.
+          </p>
+          <p className="mt-2 text-[14px] text-muted">{getModeNote()}</p>
           <div className="mt-8 flex justify-center">
             <CtaButton location="kapanis" size="lg" />
           </div>

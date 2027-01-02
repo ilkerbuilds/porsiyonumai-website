@@ -68,9 +68,9 @@ export function TermsPage() {
           </h2>
           <ul className="mt-3 space-y-2.5 text-[16px] text-muted leading-relaxed max-w-[65ch] list-disc pl-5">
             <li>
-              Ücretsiz kullanım: Günde 1 fotoğraf analizi, 1 yazılı analiz ve 1 sesli
-              analiz hakkı içerir (her biri ayrı sayılır). Tekrar öğün ekleme, ilerleme
-              ve seri takibi ücretsizdir.
+              Ücretsiz kullanım: Günde 1 fotoğraf analizi hakkı içerir. Yazılı ve sesli
+              analizler Premium planlara dahildir. Tekrar öğün ekleme, ilerleme ve seri
+              takibi ücretsizdir.
             </li>
             <li>
               Porsiyonum AI Premium: Aylık 199,99 TL veya yıllık 899,99 TL olarak
